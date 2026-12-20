@@ -1,6 +1,6 @@
 # Hi, I am Aditi
 
-I am a student in my final year. My aim is to become a Data Analyst.
+I am Computer Science student. I am in my final year. My aim is to become a Data Analyst.
 
 I am learning SQL, Excel and Python. I am willing to learn more things to enhance my skills and knowledge.
 
